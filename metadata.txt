@@ -1,0 +1,20 @@
+[general]
+name=AGIS Foncier
+qgisMinimumVersion=3.28
+qgisMaximumVersion=3.99
+version=1.0.1
+author=Achraf TOUAY
+email=contacttouay@gmail.com
+description=Recherches foncieres par adresse, parcelle, coordonnees et SIRET avec export SIG.
+about=AGIS Foncier permet les recherches adresse vers parcelle, parcelle vers adresse, par coordonnees GPS ou Lambert et par SIRET. Import CSV et Excel, export CSV, Excel, SHP et GeoPackage. Les associations cadastrales proches doivent etre verifiees. Connexion Internet requise. Cette version reste experimentale en attente de validation fonctionnelle dans QGIS.
+category=Vector
+icon=icon.png
+tags=cadastre,parcelle,adresse,foncier,geocodage,siret
+experimental=True
+deprecated=False
+changelog=1.0.1 : mise a jour du numero de version et preparation des informations de publication. Fonctionnalites identiques a 1.0.0.
+
+# A REMPLACER par les URL reelles avant soumission QGIS
+repository=https://example.com/AGIS-Foncier
+tracker=https://example.com/AGIS-Foncier/issues
+homepage=https://example.com/AGIS-Foncier
