@@ -15,6 +15,6 @@ deprecated=False
 changelog=1.0.1 : mise a jour du numero de version et preparation des informations de publication. Fonctionnalites identiques a 1.0.0.
 
 # A REMPLACER par les URL reelles avant soumission QGIS
-repository=https://example.com/AGIS-Foncier
-tracker=https://example.com/AGIS-Foncier/issues
-homepage=https://example.com/AGIS-Foncier
+repository=https://github.com/achraftouay/AGIS-FONCIER-
+tracker=https://github.com/achraftouay/AGIS-FONCIER-/issues
+homepage=https://github.com/achraftouay/AGIS-FONCIER-
